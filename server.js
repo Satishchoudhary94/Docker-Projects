@@ -31,7 +31,7 @@ app.get('/users', async (req, res) => {
 });
 
 const PORT = process.env.PORT || 3000;
-const MONGO_URI = process.env.MONGO_URI || 'mongodb://localhost:27017/signup_demo';
+const MONGO_URI = process.env.MONGO_URI || 'mongodb://admin:pass123@mongo:27017/mydb?authSource=admin';
 
 mongoose.connect(MONGO_URI).then(() => {
   console.log('Mongo connected');
